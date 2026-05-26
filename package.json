@@ -1,0 +1,13 @@
+{
+  "name": "my-chat-server",
+  "version": "1.0.0",
+  "description": "나의 첫 실시간 온라인 채팅 서버",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
